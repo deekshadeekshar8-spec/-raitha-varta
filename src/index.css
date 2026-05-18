@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  
+  --color-harvest-gold: #F5C249;
+  --color-terra: #B14F2E;
+  --color-sage: #4B5D4E;
+  --color-paper: #F9F6F1;
+  --color-clay: #7A443A;
+  --color-sun: #FFD23F;
+  --color-soil: #3D2B1F;
+
+  --color-forest-900: #1b5e20;
+  --color-forest-600: #43a047;
+  --color-forest-50: #f1f8e9;
+}
+
+@layer base {
+  body {
+    @apply bg-paper text-soil font-sans;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-serif {
+    @apply font-serif;
+  }
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-terra/20 rounded-full;
+}

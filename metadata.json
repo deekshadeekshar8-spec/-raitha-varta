@@ -1,0 +1,6 @@
+{
+  "name": "Raitha-Varta",
+  "description": "Daily 1-minute agriculture flash-cards and AI-powered leaf disease diagnosis for farmers in Karnataka. Supports Kannada and English.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["AI Advice", "Offline Caching", "Localization"]
+}
